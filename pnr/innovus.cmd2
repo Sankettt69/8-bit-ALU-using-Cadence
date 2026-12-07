@@ -1,0 +1,29 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Fri Oct  9 17:40:44 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+set init_verilog ../synthesis/alu_normal_netlist.v
+set init_top_cell alu_normal
+set init_lef_file {/home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_tech.lef /home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_macro.lef}
+set init_mmmc_file ./mmmc.tcl
+set init_pwr_net VDD
+set init_gnd_net VSS
+init_design
+win
+zoomBox -0.04100 -0.01000 0.13200 0.07550
+zoomBox -0.00050 -0.00050 0.12500 0.06150
+zoomBox 0.01500 0.00300 0.12250 0.05600
+zoomBox -0.00100 -0.00100 0.12550 0.06150

@@ -1,0 +1,132 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[14:15:26.095641] Configured Lic search path (21.01-s002): 5280@cadence
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: -files synthesize.tcl 
+Date:    Tue Oct 06 14:15:26 2026
+Host:    cadence39 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (12cores*20cpus*1physical cpu*12th Gen Intel(R) Core(TM) i7-12700 25600KB) (32385228KB)
+PID:     11780
+OS:      Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+
+[14:15:26.393474] Periodic Lic check successful
+[14:15:26.393482] Feature usage summary:
+[14:15:26.393482] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (4 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source synthesize.tcl
+#@ Begin verbose source ./synthesize.tcl
+@file(synthesize.tcl) 1: set LIB_PATH "/home/install/FOUNDRY/digital/90nm/dig/lib"
+@file(synthesize.tcl) 2: set_db init_lib_search_path $LIB_PATH
+  Setting attribute of root '/': 'init_lib_search_path' = /home/install/FOUNDRY/digital/90nm/dig/lib
+@file(synthesize.tcl) 3: set_db init_hdl_search_path ../rtl
+  Setting attribute of root '/': 'init_hdl_search_path' = ../rtl
+@file(synthesize.tcl) 6: set_db library $LIB_PATH/slow.lib
+
+Threads Configured:3
+
+  Message Summary for Library slow.lib:
+  *************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  Missing library level attribute. [LBR-516]: 1
+  *************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 0.900000, 125.000000) in library 'slow.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+  Setting attribute of root '/': 'library' = /home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib
+@file(synthesize.tcl) 8: read_hdl -language v2001 ../rtl/array_mult_8x8.v
+@file(synthesize.tcl) 9: read_hdl -language v2001 ../rtl/restoring_div_8.v
+@file(synthesize.tcl) 10: read_hdl -language v2001 ../rtl/alu_normal.v
+@file(synthesize.tcl) 12: elaborate alu_normal
+  Library has 324 usable logic and 128 usable sequential lib-cells.
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'alu_normal' from file '../rtl/../rtl/alu_normal.v'.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'alu_normal'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_elab
+--------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |         0.00 | 
+--------------------------------------------------------
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: alu_normal, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: alu_normal, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: post_elab
+---------------------------------------------------------
+| Transform          | Accepts | Rejects | Runtime (ms) | 
+---------------------------------------------------------
+| hlo_clip_mux_input |       0 |       0 |         0.00 | 
+| hlo_clip           |       0 |       0 |         0.00 | 
+---------------------------------------------------------
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+@file(synthesize.tcl) 14: check_design -unresolved
+
+
+ 	 Check Design Report (c)
+	 ------------------- 
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'alu_normal'
+
+No empty modules in design 'alu_normal'
+
+  Done Checking the design.
+@file(synthesize.tcl) 16: create_clock -name clk -period 100 [get_ports clk]
+Warning : Could not find requested search value. [SDC-208] [get_ports]
+        : The 'get_ports' command  cannot find any ports named 'clk'
+        : Use get_* commands to find the objects along with a wild card entry in the name of the object to check if the object is existing with different naming style.
+Error   : A required object parameter could not be found. [TUI-61] [create_clock]
+        : An object of type 'port|pin|hpin' named '' could not be found.
+        : Check to make sure that the object exists and is of the correct type.  The 'what_is' command can be used to determine the type of an object.
+
+Usage: create_clock [-add] [-name <string>] [-comment <string>]
+           [-domain <string>] -period <float> [-waveform <float>+]
+           [-apply_inverted <port|pin|hpin>+] [<port|pin|hpin>+]
+
+    [-add]:
+        should the sources add or overwrite 
+    [-name <string>]:
+        name of clock 
+    [-comment <string>]:
+        comment to be tagged with this command 
+    [-domain <string>]:
+        name of the clock domain for the clock 
+    -period <float>:
+        clock_period 
+    [-waveform <float>+]:
+        waveform string 
+    [-apply_inverted <port|pin|hpin>+]:
+        Sources(port | pin | hpin) that are inverted 
+    [<port|pin|hpin>+]:
+        Sources(port | pin | hpin) that are not inverted 
+#@ End verbose source ./synthesize.tcl
+1
+Encountered problems processing file: synthesize.tcl
+WARNING: This version of the tool is 1565 days old.

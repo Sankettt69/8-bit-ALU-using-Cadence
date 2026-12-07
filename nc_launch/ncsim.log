@@ -1,0 +1,23 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_alu_normal.a tb_alu_normal.b tb_alu_normal.carry_flag tb_alu_normal.opcode tb_alu_normal.overflow_flag tb_alu_normal.result tb_alu_normal.valid_flag tb_alu_normal.zero_flag
+Created probe 1
+ncsim> run
+=========== 8-bit Normal ALU Testbench ===========
+Simulation interrupted at 0 FS + 0
+ncsim> run
+Simulation interrupted at 0 FS + 2
+ncsim> run
+Simulation interrupted at 0 FS + 3
+ncsim> run
+PASS |     ADD  | a=100 b= 50 | result=  150 | Z=0 C=0 V=1 Valid=1
+Simulation interrupted at 10 NS + 0
+ncsim> ^C
+ncsim> exit
+ncsim: Memory Usage - 38.6M program + 270.9M data = 309.5M total (313.1M Peak)
+ncsim: CPU Usage - 1.4s system + 0.4s user = 1.8s total (234.8s, 0.8% cpu)

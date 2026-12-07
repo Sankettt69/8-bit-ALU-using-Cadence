@@ -1,0 +1,56 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Fri Oct  9 19:10:43 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+set init_verilog ../synthesis/alu_normal_netlist.v
+set init_top_cell alu_normal
+set init_lef_file /home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_translated.lef
+set init_mmmc_file ./mmmc.tcl
+set init_pwr_net VDD
+set init_gnd_net VSS
+init_design
+floorPlan -site gsclib090site -r 1.0 0.7 10 10 10 10
+globalNetConnect VDD -type pgpin -pin VDD -inst * -verbose
+globalNetConnect VSS -type pgpin -pin VSS -inst * -verbose
+addRing -nets {VDD VSS} -type core_rings -layer {top Metal5 bottom Metal5 left Metal6 right Metal6} -width 2 -spacing 1 -offset 1
+sroute -nets {VDD VSS}
+place_design
+optDesign -preCTS
+routeDesign
+optDesign -postRoute
+win
+zoomBox 18.47450 1.70600 183.06200 82.95800
+panPage -1 0
+zoomBox -11.49000 6.50350 128.40950 75.56800
+panPage 0 1
+zoomBox -31.76700 21.92850 132.82150 103.18100
+panPage 0 -1
+zoomBox -55.85950 -8.61100 137.77400 86.98000
+zoomBox -31.74550 -2.46900 132.84300 78.78350
+panPage 0 1
+gui_select -rect {118.01400 57.69250 118.01400 63.82000}
+panPage 0 -1
+zoomBox -58.30350 -8.97850 135.33000 86.61250
+panPage 0 1
+panPage 0 -1
+panPage 0 1
+panPage 0 -1
+fit
+saveDesign -cellview {Normal_ALU alu_normal layout}
+saveDesign -cellview {Normal_ALU alu_normal layout}
+saveDesign alu_normal
+saveDesign alu_normal
+saveDesign alu_normal

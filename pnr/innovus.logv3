@@ -1,0 +1,110 @@
+[10/09 18:14:34      0s] 
+[10/09 18:14:34      0s] Cadence Innovus(TM) Implementation System.
+[10/09 18:14:34      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/09 18:14:34      0s] 
+[10/09 18:14:34      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[10/09 18:14:34      0s] Options:	-file pnr.tcl 
+[10/09 18:14:34      0s] Date:		Fri Oct  9 18:14:34 2026
+[10/09 18:14:34      0s] Host:		cadence2 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (6cores*12cpus*12th Gen Intel(R) Core(TM) i5-12400 18432KB)
+[10/09 18:14:34      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[10/09 18:14:34      0s] 
+[10/09 18:14:34      0s] License:
+[10/09 18:14:34      0s] 		[18:14:34.095657] Configured Lic search path (21.01-s002): 5280@cadence
+
+[10/09 18:14:34      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[10/09 18:14:34      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[10/09 18:14:41      7s] Reset Parastics called with the command setExtractRCMode -reset**WARN: (IMPOPT-801):	Genus executable not found in PATH. Install Genus, add the path to the genus executable in the PATH variable and rerun Innovus.
+[10/09 18:14:42      8s] @(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[10/09 18:14:42      8s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[10/09 18:14:42      8s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[10/09 18:14:42      8s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[10/09 18:14:42      8s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[10/09 18:14:42      8s] @(#)CDS: CPE v21.15-s076
+[10/09 18:14:42      8s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[10/09 18:14:42      8s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[10/09 18:14:42      8s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[10/09 18:14:42      8s] @(#)CDS: RCDB 11.15.0
+[10/09 18:14:42      8s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[10/09 18:14:42      8s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[10/09 18:14:42      8s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_13809_cadence2_students_sWkKqA.
+
+[10/09 18:14:42      8s] Change the soft stacksize limit to 0.2%RAM (31 mbytes). Set global soft_stack_size_limit to change the value.
+[10/09 18:14:43      9s] 
+[10/09 18:14:43      9s] **INFO:  MMMC transition support version v31-84 
+[10/09 18:14:43      9s] 
+[10/09 18:14:43      9s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[10/09 18:14:43      9s] <CMD> suppressMessage ENCEXT-2799
+[10/09 18:14:43      9s] Sourcing file "pnr.tcl" ...
+[10/09 18:14:43      9s] <CMD> set init_verilog ../synthesis/alu_normal_netlist.v
+[10/09 18:14:43      9s] <CMD> set init_top_cell alu_normal
+[10/09 18:14:43      9s] <CMD> set init_lef_file {/home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_tech.lef /home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_macro.lef}
+[10/09 18:14:43      9s] <CMD> set init_mmmc_file ./mmmc.tcl
+[10/09 18:14:43      9s] <CMD> set init_pwr_net VDD
+[10/09 18:14:43      9s] <CMD> set init_gnd_net VSS
+[10/09 18:14:43      9s] <CMD> init_design
+[10/09 18:14:44      9s] #% Begin Load MMMC data ... (date=10/09 18:14:44, mem=980.2M)
+[10/09 18:14:44      9s] #% End Load MMMC data ... (date=10/09 18:14:44, total cpu=0:00:00.0, real=0:00:00.0, peak res=981.3M, current mem=981.3M)
+[10/09 18:14:44      9s] 
+[10/09 18:14:44      9s] Loading LEF file /home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_tech.lef ...
+[10/09 18:14:44      9s] **ERROR: (IMPLF-111):	Layer 'Metal1' is not defined
+**ERROR: (IMPLF-224):	Failed to create via 'VIA1X'.
+**ERROR: (IMPLF-3):	Error found when processing LEF file '/home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_tech.lef'. The subsequent file content is ignored. Refer to error messages above for details. Fix the errors, and restart 'Innovus'.
+Type 'man IMPLF-3' for more detail.
+[10/09 18:14:44      9s] **ERROR: (IMPLF-26):	No technology information is defined in the first LEF file.
+Please rearrange the LEF file order and make sure the technology LEF file is the
+first one, exit and restart Innovus.
+**ERROR: (IMPLF-26):	No technology information is defined in the first LEF file.
+Please rearrange the LEF file order and make sure the technology LEF file is the
+first one, exit and restart Innovus.
+**ERROR: (IMPSYT-16013):	Loading LEF file(s) failed, and has aborted. Refer to error messages above for details. Please exit the tools and fix the errors first, then re-load design again.
+[10/09 18:14:44      9s] **ERROR: (IMPSYT-6692):	Invalid return code while executing 'pnr.tcl' was returned and script processing was stopped. Review the following error in 'pnr.tcl' then restart.
+[10/09 18:14:44      9s] Error info: pnr.tcl: 
+[10/09 18:14:44      9s]     while executing
+[10/09 18:14:44      9s] "error $msg"
+[10/09 18:14:44      9s]     (procedure "apply_design" line 34)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "apply_design $loadViewDefinition"
+[10/09 18:14:44      9s]     (procedure "init_design" line 405)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "init_design"
+[10/09 18:14:44      9s]     (file "pnr.tcl" line 10)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "::se_source_orig pnr.tcl"
+[10/09 18:14:44      9s]     ("uplevel" body line 1)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "uplevel [concat ::se_source_orig $args]"
+[10/09 18:14:44      9s]     (procedure "source" line 188)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "source pnr.tcl"
+[10/09 18:14:44      9s]     ("uplevel" body line 1)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "uplevel #0 source pnr.tcl"
+[10/09 18:14:44      9s]     ("eval" body line 1)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "eval {uplevel #0 source pnr.tcl}"
+[10/09 18:14:44      9s]     (in namespace inscope "::" script line 1)
+[10/09 18:14:44      9s]     invoked from within
+[10/09 18:14:44      9s] "namespace inscope :: eval "uplevel #0 source $fileName"".
+[10/09 18:14:44      9s] <CMD> win
+[10/09 18:41:13    113s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Fri Oct  9 18:41:13 2026
+  Total CPU time:     0:01:53
+  Total real time:    0:26:40
+  Peak memory (main): 1009.35MB
+
+[10/09 18:41:13    113s] 
+[10/09 18:41:13    113s] *** Memory Usage v#1 (Current mem = 996.117M, initial mem = 483.863M) ***
+[10/09 18:41:13    113s] 
+[10/09 18:41:13    113s] *** Summary of all messages that are not suppressed in this session:
+[10/09 18:41:13    113s] Severity  ID               Count  Summary                                  
+[10/09 18:41:13    113s] ERROR     IMPLF-3              1  Error found when processing LEF file '%s...
+[10/09 18:41:13    113s] ERROR     IMPLF-26             2  No technology information is defined in ...
+[10/09 18:41:13    113s] ERROR     IMPLF-224            1  Failed to create via '%s'.               
+[10/09 18:41:13    113s] ERROR     IMPLF-111            1  Layer '%s' is not defined                
+[10/09 18:41:13    113s] ERROR     IMPSYT-6692          1  Invalid return code while executing '%s'...
+[10/09 18:41:13    113s] ERROR     IMPSYT-16013         1  Loading LEF file(s) failed, and has abor...
+[10/09 18:41:13    113s] WARNING   IMPOPT-801           1  Genus executable not found in PATH%s. In...
+[10/09 18:41:13    113s] *** Message Summary: 1 warning(s), 7 error(s)
+[10/09 18:41:13    113s] 
+[10/09 18:41:13    113s] --- Ending "Innovus" (totcpu=0:01:53, real=0:26:39, mem=996.1M) ---

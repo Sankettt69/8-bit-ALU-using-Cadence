@@ -1,0 +1,19 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+Options:	-file pnr.tcl 
+Date:		Tue Oct  6 14:41:24 2026
+Host:		cadence39 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (12cores*20cpus*12th Gen Intel(R) Core(TM) i7-12700 25600KB)
+OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+License:
+		[14:41:24.095617] Configured Lic search path (21.01-s002): 5280@cadence
+
+**WARN: (IMPLIC-23):		Current status: 'ERROR (LMF-10015): License call failed for feature First_Encounter_VIP, version 21.100 and quantity 1. The license server search path is defined as <none>. The FLEXnet error message is as follows,
+    FLEXnet ERROR(-15, 234, 0): Cannot connect to license server system.
+
+Run 'lic_error LMF-10015' for more information.' (-15)
+		Fail to find any innovus license...
+		Check your Innovus license status.

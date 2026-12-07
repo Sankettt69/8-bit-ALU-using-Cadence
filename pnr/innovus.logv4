@@ -1,0 +1,353 @@
+[10/09 19:03:04      0s] 
+[10/09 19:03:04      0s] Cadence Innovus(TM) Implementation System.
+[10/09 19:03:04      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/09 19:03:04      0s] 
+[10/09 19:03:04      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[10/09 19:03:04      0s] Options:	-file pnr.tcl 
+[10/09 19:03:04      0s] Date:		Fri Oct  9 19:03:04 2026
+[10/09 19:03:04      0s] Host:		cadence2 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (6cores*12cpus*12th Gen Intel(R) Core(TM) i5-12400 18432KB)
+[10/09 19:03:04      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[10/09 19:03:04      0s] 
+[10/09 19:03:04      0s] License:
+[10/09 19:03:04      0s] 		[19:03:04.095625] Configured Lic search path (21.01-s002): 5280@cadence
+
+[10/09 19:03:04      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[10/09 19:03:04      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[10/09 19:03:12      7s] Reset Parastics called with the command setExtractRCMode -reset**WARN: (IMPOPT-801):	Genus executable not found in PATH. Install Genus, add the path to the genus executable in the PATH variable and rerun Innovus.
+[10/09 19:03:13      9s] @(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[10/09 19:03:13      9s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[10/09 19:03:13      9s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[10/09 19:03:13      9s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[10/09 19:03:13      9s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[10/09 19:03:13      9s] @(#)CDS: CPE v21.15-s076
+[10/09 19:03:13      9s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[10/09 19:03:13      9s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[10/09 19:03:13      9s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[10/09 19:03:13      9s] @(#)CDS: RCDB 11.15.0
+[10/09 19:03:13      9s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[10/09 19:03:13      9s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[10/09 19:03:13      9s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_18568_cadence2_students_EuKD16.
+
+[10/09 19:03:13      9s] Change the soft stacksize limit to 0.2%RAM (31 mbytes). Set global soft_stack_size_limit to change the value.
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] **INFO:  MMMC transition support version v31-84 
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[10/09 19:03:15     10s] <CMD> suppressMessage ENCEXT-2799
+[10/09 19:03:15     10s] Sourcing file "pnr.tcl" ...
+[10/09 19:03:15     10s] <CMD> set init_verilog ../synthesis/alu_normal_netlist.v
+[10/09 19:03:15     10s] <CMD> set init_top_cell alu_normal
+[10/09 19:03:15     10s] <CMD> set init_lef_file /home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_translated.lef
+[10/09 19:03:15     10s] <CMD> set init_mmmc_file ./mmmc.tcl
+[10/09 19:03:15     10s] <CMD> set init_pwr_net VDD
+[10/09 19:03:15     10s] <CMD> set init_gnd_net VSS
+[10/09 19:03:15     10s] <CMD> init_design
+[10/09 19:03:15     10s] #% Begin Load MMMC data ... (date=10/09 19:03:15, mem=981.2M)
+[10/09 19:03:15     10s] #% End Load MMMC data ... (date=10/09 19:03:15, total cpu=0:00:00.0, real=0:00:00.0, peak res=982.1M, current mem=982.1M)
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] Loading LEF file /home/install/FOUNDRY/digital/90nm/dig/lef/gsclib090_translated.lef ...
+[10/09 19:03:15     10s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[10/09 19:03:15     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/09 19:03:15     10s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[10/09 19:03:15     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/09 19:03:15     10s] Set DBUPerIGU to M2 pitch 580.
+[10/09 19:03:15     10s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/09 19:03:15     10s] Type 'man IMPLF-200' for more detail.
+[10/09 19:03:15     10s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[10/09 19:03:15     10s] Loading view definition file from ./mmmc.tcl
+[10/09 19:03:15     10s] Reading slow_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[10/09 19:03:15     10s] Read 479 cells in library 'slow' 
+[10/09 19:03:15     10s] Ending "PreSetAnalysisView" (total cpu=0:00:00.3, real=0:00:00.0, peak res=1050.4M, current mem=1002.4M)
+[10/09 19:03:15     10s] *** End library_loading (cpu=0.00min, real=0.00min, mem=30.0M, fe_cpu=0.17min, fe_real=0.18min, fe_mem=1018.6M) ***
+[10/09 19:03:15     10s] #% Begin Load netlist data ... (date=10/09 19:03:15, mem=1002.4M)
+[10/09 19:03:15     10s] *** Begin netlist parsing (mem=1018.6M) ***
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[10/09 19:03:15     10s] Type 'man IMPVL-159' for more detail.
+[10/09 19:03:15     10s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[10/09 19:03:15     10s] To increase the message display limit, refer to the product command reference manual.
+[10/09 19:03:15     10s] Created 479 new cells from 1 timing libraries.
+[10/09 19:03:15     10s] Reading netlist ...
+[10/09 19:03:15     10s] Backslashed names will retain backslash and a trailing blank character.
+[10/09 19:03:15     10s] Reading verilog netlist '../synthesis/alu_normal_netlist.v'
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] *** Memory Usage v#1 (Current mem = 1018.613M, initial mem = 483.863M) ***
+[10/09 19:03:15     10s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1018.6M) ***
+[10/09 19:03:15     10s] #% End Load netlist data ... (date=10/09 19:03:15, total cpu=0:00:00.0, real=0:00:00.0, peak res=1012.1M, current mem=1012.1M)
+[10/09 19:03:15     10s] Set top cell to alu_normal.
+[10/09 19:03:15     10s] Hooked 479 DB cells to tlib cells.
+[10/09 19:03:15     10s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1019.3M, current mem=1019.3M)
+[10/09 19:03:15     10s] Starting recursive module instantiation check.
+[10/09 19:03:15     10s] No recursion found.
+[10/09 19:03:15     10s] Building hierarchical netlist for Cell alu_normal ...
+[10/09 19:03:15     10s] *** Netlist is unique.
+[10/09 19:03:15     10s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[10/09 19:03:15     10s] ** info: there are 488 modules.
+[10/09 19:03:15     10s] ** info: there are 579 stdCell insts.
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] *** Memory Usage v#1 (Current mem = 1074.027M, initial mem = 483.863M) ***
+[10/09 19:03:15     10s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/09 19:03:15     10s] Type 'man IMPFP-3961' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/09 19:03:15     10s] Type 'man IMPFP-3961' for more detail.
+[10/09 19:03:15     10s] Horizontal Layer M1 offset = 290 (derived)
+[10/09 19:03:15     10s] Vertical Layer M2 offset = 290 (derived)
+[10/09 19:03:15     10s] Start create_tracks
+[10/09 19:03:15     10s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[10/09 19:03:15     10s] Extraction setup Started 
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] Trim Metal Layers:
+[10/09 19:03:15     10s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2773' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 1.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 1.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 1.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 1.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 1.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M6 and M7 is not defined in the capacitance table file. The via resistance of 1.4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M7 and M8 is not defined in the capacitance table file. The via resistance of 0.35 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2776):	The via resistance between layers M8 and M9 is not defined in the capacitance table file. The via resistance of 0.35 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[10/09 19:03:15     10s] Type 'man IMPEXT-2776' for more detail.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.08 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.06 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.06 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.06 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.06 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.06 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.06 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M8 is not defined in the cap table. Therefore, the LEF value 0.02 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M9 is not defined in the cap table. Therefore, the LEF value 0.02 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[10/09 19:03:15     10s] Summary of Active RC-Corners : 
+[10/09 19:03:15     10s]  
+[10/09 19:03:15     10s]  Analysis View: slow_view
+[10/09 19:03:15     10s]     RC-Corner Name        : rc_typ
+[10/09 19:03:15     10s]     RC-Corner Index       : 0
+[10/09 19:03:15     10s]     RC-Corner Temperature : 25 Celsius
+[10/09 19:03:15     10s]     RC-Corner Cap Table   : ''
+[10/09 19:03:15     10s]     RC-Corner PreRoute Res Factor         : 1
+[10/09 19:03:15     10s]     RC-Corner PreRoute Cap Factor         : 1
+[10/09 19:03:15     10s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[10/09 19:03:15     10s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[10/09 19:03:15     10s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[10/09 19:03:15     10s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+[10/09 19:03:15     10s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+[10/09 19:03:15     10s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[10/09 19:03:15     10s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[10/09 19:03:15     10s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] Trim Metal Layers:
+[10/09 19:03:15     10s] LayerId::1 widthSet size::1
+[10/09 19:03:15     10s] LayerId::2 widthSet size::1
+[10/09 19:03:15     10s] LayerId::3 widthSet size::1
+[10/09 19:03:15     10s] LayerId::4 widthSet size::1
+[10/09 19:03:15     10s] LayerId::5 widthSet size::1
+[10/09 19:03:15     10s] LayerId::6 widthSet size::1
+[10/09 19:03:15     10s] LayerId::7 widthSet size::1
+[10/09 19:03:15     10s] LayerId::8 widthSet size::1
+[10/09 19:03:15     10s] LayerId::9 widthSet size::1
+[10/09 19:03:15     10s] Updating RC grid for preRoute extraction ...
+[10/09 19:03:15     10s] eee: pegSigSF::1.070000
+[10/09 19:03:15     10s] Initializing multi-corner resistance tables ...
+[10/09 19:03:15     10s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] eee: l::9 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[10/09 19:03:15     10s] {RT rc_typ 0 9 9 {8 0} 1}
+[10/09 19:03:15     10s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.700000 newSi=0.000000 wHLS=1.750000 siPrev=0 viaL=0.000000
+[10/09 19:03:15     10s] *Info: initialize multi-corner CTS.
+[10/09 19:03:15     10s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1284.3M, current mem=1049.3M)
+[10/09 19:03:15     10s] Reading timing constraints file '../synthesis/alu_normal.sdc' ...
+[10/09 19:03:15     10s] Current (total cpu=0:00:10.8, real=0:00:11.0, peak res=1292.8M, current mem=1292.8M)
+[10/09 19:03:15     10s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../synthesis/alu_normal.sdc, Line 9).
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../synthesis/alu_normal.sdc, Line 10).
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] **WARN: (TCLCMD-1142):	Virtual clock 'vclk' is being created with no source objects. (File ../synthesis/alu_normal.sdc, Line 15).
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] INFO (CTE): Reading of timing constraints file ../synthesis/alu_normal.sdc completed, with 3 WARNING
+[10/09 19:03:15     10s] Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1312.9M, current mem=1312.9M)
+[10/09 19:03:15     10s] Current (total cpu=0:00:10.8, real=0:00:11.0, peak res=1312.9M, current mem=1312.9M)
+[10/09 19:03:15     10s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[10/09 19:03:15     10s] Summary for sequential cells identification: 
+[10/09 19:03:15     10s]   Identified SBFF number: 112
+[10/09 19:03:15     10s]   Identified MBFF number: 0
+[10/09 19:03:15     10s]   Identified SB Latch number: 0
+[10/09 19:03:15     10s]   Identified MB Latch number: 0
+[10/09 19:03:15     10s]   Not identified SBFF number: 8
+[10/09 19:03:15     10s]   Not identified MBFF number: 0
+[10/09 19:03:15     10s]   Not identified SB Latch number: 0
+[10/09 19:03:15     10s]   Not identified MB Latch number: 0
+[10/09 19:03:15     10s]   Number of sequential cells which are not FFs: 32
+[10/09 19:03:15     10s] Total number of combinational cells: 317
+[10/09 19:03:15     10s] Total number of sequential cells: 152
+[10/09 19:03:15     10s] Total number of tristate cells: 10
+[10/09 19:03:15     10s] Total number of level shifter cells: 0
+[10/09 19:03:15     10s] Total number of power gating cells: 0
+[10/09 19:03:15     10s] Total number of isolation cells: 0
+[10/09 19:03:15     10s] Total number of power switch cells: 0
+[10/09 19:03:15     10s] Total number of pulse generator cells: 0
+[10/09 19:03:15     10s] Total number of always on buffers: 0
+[10/09 19:03:15     10s] Total number of retention cells: 0
+[10/09 19:03:15     10s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[10/09 19:03:15     10s] Total number of usable buffers: 16
+[10/09 19:03:15     10s] List of unusable buffers:
+[10/09 19:03:15     10s] Total number of unusable buffers: 0
+[10/09 19:03:15     10s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[10/09 19:03:15     10s] Total number of usable inverters: 19
+[10/09 19:03:15     10s] List of unusable inverters:
+[10/09 19:03:15     10s] Total number of unusable inverters: 0
+[10/09 19:03:15     10s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[10/09 19:03:15     10s] Total number of identified usable delay cells: 8
+[10/09 19:03:15     10s] List of identified unusable delay cells:
+[10/09 19:03:15     10s] Total number of identified unusable delay cells: 0
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Deleting Cell Server Begin ...
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Deleting Cell Server End ...
+[10/09 19:03:15     10s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1335.2M, current mem=1335.2M)
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[10/09 19:03:15     10s] Summary for sequential cells identification: 
+[10/09 19:03:15     10s]   Identified SBFF number: 112
+[10/09 19:03:15     10s]   Identified MBFF number: 0
+[10/09 19:03:15     10s]   Identified SB Latch number: 0
+[10/09 19:03:15     10s]   Identified MB Latch number: 0
+[10/09 19:03:15     10s]   Not identified SBFF number: 8
+[10/09 19:03:15     10s]   Not identified MBFF number: 0
+[10/09 19:03:15     10s]   Not identified SB Latch number: 0
+[10/09 19:03:15     10s]   Not identified MB Latch number: 0
+[10/09 19:03:15     10s]   Number of sequential cells which are not FFs: 32
+[10/09 19:03:15     10s]  Visiting view : slow_view
+[10/09 19:03:15     10s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[10/09 19:03:15     10s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[10/09 19:03:15     10s]  Visiting view : slow_view
+[10/09 19:03:15     10s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[10/09 19:03:15     10s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[10/09 19:03:15     10s] TLC MultiMap info (StdDelay):
+[10/09 19:03:15     10s]   : slow_corner + slow_lib + 1 + no RcCorner := 33ps
+[10/09 19:03:15     10s]   : slow_corner + slow_lib + 1 + rc_typ := 35.9ps
+[10/09 19:03:15     10s]  Setting StdDelay to: 35.9ps
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Deleting Cell Server Begin ...
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] TimeStamp Deleting Cell Server End ...
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] *** Summary of all messages that are not suppressed in this session:
+[10/09 19:03:15     10s] Severity  ID               Count  Summary                                  
+[10/09 19:03:15     10s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/09 19:03:15     10s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[10/09 19:03:15     10s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[10/09 19:03:15     10s] WARNING   IMPEXT-2766          9  The sheet resistance for layer %s is not...
+[10/09 19:03:15     10s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[10/09 19:03:15     10s] WARNING   IMPEXT-2776          8  The via resistance between layers %s and...
+[10/09 19:03:15     10s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[10/09 19:03:15     10s] WARNING   TCLCMD-1142          1  Virtual clock '%s' is being created with...
+[10/09 19:03:15     10s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[10/09 19:03:15     10s] *** Message Summary: 984 warning(s), 0 error(s)
+[10/09 19:03:15     10s] 
+[10/09 19:03:15     10s] **ERROR: (IMPDBTCL-248):	'type' is not a recognized object or attribute for object type 'string'. Update its value to match one of the 'string' attributes. Run 'help string' to get a list of all 'string' attributes.
+**ERROR: (IMPSYT-6692):	Invalid return code while executing 'pnr.tcl' was returned and script processing was stopped. Review the following error in 'pnr.tcl' then restart.
+[10/09 19:03:15     10s] Error info: pnr.tcl: 
+[10/09 19:03:15     10s]     while executing
+[10/09 19:03:15     10s] "get_db layers -if {.type == routing} .name"
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "puts [get_db layers -if {.type == routing} .name]"
+[10/09 19:03:15     10s]     (file "pnr.tcl" line 13)
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "::se_source_orig pnr.tcl"
+[10/09 19:03:15     10s]     ("uplevel" body line 1)
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "uplevel [concat ::se_source_orig $args]"
+[10/09 19:03:15     10s]     (procedure "source" line 188)
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "source pnr.tcl"
+[10/09 19:03:15     10s]     ("uplevel" body line 1)
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "uplevel #0 source pnr.tcl"
+[10/09 19:03:15     10s]     ("eval" body line 1)
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "eval {uplevel #0 source pnr.tcl}"
+[10/09 19:03:15     10s]     (in namespace inscope "::" script line 1)
+[10/09 19:03:15     10s]     invoked from within
+[10/09 19:03:15     10s] "namespace inscope :: eval "uplevel #0 source $fileName"".
+[10/09 19:03:15     10s] <CMD> win
+[10/09 19:04:45     15s] can't read "(ls -t innovus.log* | head -1)": no such variable
+[10/09 19:06:40     21s] 
+[10/09 19:06:40     21s] *** Memory Usage v#1 (Current mem = 1513.574M, initial mem = 483.863M) ***
+[10/09 19:06:40     21s] 
+[10/09 19:06:40     21s] *** Summary of all messages that are not suppressed in this session:
+[10/09 19:06:40     21s] Severity  ID               Count  Summary                                  
+[10/09 19:06:40     21s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/09 19:06:40     21s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[10/09 19:06:40     21s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[10/09 19:06:40     21s] ERROR     IMPDBTCL-248         1  '%s' is not a recognized object or attri...
+[10/09 19:06:40     21s] WARNING   IMPEXT-2766          9  The sheet resistance for layer %s is not...
+[10/09 19:06:40     21s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[10/09 19:06:40     21s] WARNING   IMPEXT-2776          8  The via resistance between layers %s and...
+[10/09 19:06:40     21s] ERROR     IMPSYT-6692          1  Invalid return code while executing '%s'...
+[10/09 19:06:40     21s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[10/09 19:06:40     21s] WARNING   IMPOPT-801           1  Genus executable not found in PATH%s. In...
+[10/09 19:06:40     21s] WARNING   TCLCMD-1142          1  Virtual clock '%s' is being created with...
+[10/09 19:06:40     21s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[10/09 19:06:40     21s] *** Message Summary: 985 warning(s), 2 error(s)
+[10/09 19:06:40     21s] 
+[10/09 19:06:40     21s] --- Ending "Innovus" (totcpu=0:00:21.0, real=0:03:36, mem=1513.6M) ---
